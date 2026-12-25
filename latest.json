@@ -1,13 +1,13 @@
 {
   "app": "Wrid POS Desktop",
-  "version": "0.2.16",
+  "version": "0.2.17",
   "platform": "windows-x64",
   "min_os": "Windows 10 64-bit",
-  "file_name": "WridPos-0.2.16-x64.msi",
-  "size_bytes": 53719040,
-  "sha256": "9bf6361a83ffdb1f036306efc9e87fa33bce3d29b7fcd7ff5e625c6bdfa8bc05",
-  "download_url": "https://github.com/3nady/wrid-pos-desktop-releases/releases/download/v0.2.16/WridPos-0.2.16-x64.msi",
-  "release_page": "https://github.com/3nady/wrid-pos-desktop-releases/releases/tag/v0.2.16",
-  "silent_install": "msiexec /i WridPos-0.2.16-x64.msi /qn",
-  "released_at": "2026-12-25"
+  "file_name": "WridPos-0.2.17-x64.msi",
+  "size_bytes": 53751808,
+  "sha256": "3c42133e836c107fb089643ee84110a864bec99559a77092b07ef40f817efdb2",
+  "download_url": "https://github.com/3nady/wrid-pos-desktop-releases/releases/download/v0.2.17/WridPos-0.2.17-x64.msi",
+  "release_page": "https://github.com/3nady/wrid-pos-desktop-releases/releases/tag/v0.2.17",
+  "silent_install": "msiexec /i WridPos-0.2.17-x64.msi /qn",
+  "released_at": "2026-12-26"
 }
